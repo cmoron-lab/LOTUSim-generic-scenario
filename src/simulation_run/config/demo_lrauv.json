@@ -1,0 +1,14 @@
+{
+  "world_file": "lotusim.world",
+
+  "agents": {
+    "Lrauv_propeller": {
+      "nb_agents": 1,
+      "poses": [
+        [0.0, 0.0, -30.0, 0.0, 0.0, 0.0]
+      ],
+      "model": "model.sdf",
+      "xdyn": true
+    }
+  }
+}
